@@ -1,0 +1,45 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    margin: 0 auto;
+    margin-top: 50px;
+    font-size: 32px;
+    gap: 10px;
+}
+.Game-board{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    gap:20px;
+}
+.cell{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    font-size: 2rem;
+}
+#message{
+    margin-bottom: 40px;
+}
+#Restart_game{
+    width: 120px;
+    height: 40px;
+    font-size: 20px;
+    margin-top: 20px;
+    padding: 10px 10px;
+    text-align: center;
+    border:none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: aqua;
+
+}
+#Restart_game:hover{
+    background-color: white;
+    color: black;
+    transform: scale(1.07);
+}
+h1{
+    margin-bottom: 0%;
+}
