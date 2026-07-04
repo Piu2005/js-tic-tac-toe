@@ -1,0 +1,46 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 30px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0px;
+}
+#score{
+    margin-bottom: 20px;
+    margin-top: 0%;
+}
+#gamecanvas{
+    background-color: rgb(27, 153, 134);
+    border: 2px solid rgb(3, 3, 3);
+    align-self: center;
+    box-shadow: 0 0 30px crimson;
+}
+#restart_it{
+    background-color: crimson;
+    width: 130px;
+    height: 50px;
+    text-align: center;
+    font-size: medium;
+    margin-top: 20px;
+    padding: 10px 10px;
+    border:none;
+    border-radius: 10px;
+    cursor:pointer;
+    transition: 0.25s ease;
+}
+#restart_it:hover{
+    background-color: rgb(244, 198, 207);
+    color: black;
+    transform:scale(1.05);
+}
+.message{
+    margin-top: 20px;
+}
