@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Flappy Bird</title>
+</head>
+<body class="classic">
+    <div class="container">
+        <h1>🐦 Flappy-Bird 🐦</h1>
+        <div class="theme-selector">
+            <button id="classic-btn">Classic 🌞</button>
+            <button id="neon-btn">Neon 🌙</button>
+        </div>
+        <div id="score"> Score: 0</div>
+        <canvas id="gamecanvas" width="700" height="500" style="border: 1px solid hsl(0, 0%, 2%);"></canvas>
+        <div class="message">Press Space to Start!</div>
+        <button id="restart" disabled>Restart</button>
+        <p class="inst">Instructions:  Press SPACE to flap • Avoid the pipes • Don't hit the ground</p>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>

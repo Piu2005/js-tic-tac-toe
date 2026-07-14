@@ -1,0 +1,146 @@
+body{
+    margin:0%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.4s;
+    /* overflow: hidden; */
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+h1{
+    margin: 0%;
+    font-size: 3rem;
+}
+.theme-selector{
+    display: flex;
+    gap: 40px;
+
+}
+.theme-selector button, #restart{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+.theme-selector button:hover, #restart:hover{
+    transform: scale(1.08);
+    opacity: .9;
+}
+#gamecanvas{
+    border-radius: 12px;
+    border: 3px solid black;
+    background: skyblue;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.63);
+}
+#score{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.message{
+    font-size:1.2rem;
+    font-weight: bold;
+}
+.inst{
+    font-size:0.9rem;
+    opacity: .8;
+    font-weight: bold;
+    text-align: center;
+    max-width: 650px;
+}
+body.classic{
+    /* background: rgb(45, 182, 236); */
+     background:
+    linear-gradient(
+        to bottom,
+        #95dcf8,
+        #d7f2ff
+    );
+    color:black;
+}
+body.neon{
+    background: linear-gradient(
+        to bottom,
+        #011218,
+        #5e0978
+    );;
+    color:#000000;
+    text-shadow:
+        0 0 15px #00F5FF,
+        0 0 35px #00F5FF;
+}
+.active{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+body.neon #gamecanvas{
+    border-radius: 12px;
+    border: 3px solid #00F5FF;
+    background: #050B18;;
+    box-shadow: 
+        0 0 15px #120269,
+        0 0 30px #31d1d7,
+        0 0 50px #01132b;
+}
+body.neon button{
+    background-color: #FF00FF;
+    color: white;
+    border: none;
+    box-shadow:
+        0 0 10px #FF00FF,
+        0 0 25px #FF00FF;
+}
+body.neon button:hover{
+    transform: scale(1.08);
+    background-color: #FF4DFF;
+}
+body.neon #score{
+    color: #085a5d;
+     text-shadow:
+        0 0 15px #00F5FF,
+        0 0 35px #00F5FF;
+}
+body.neon h1{
+    color: #00F5FF;
+    text-shadow:
+        0 0 15px #00F5FF,
+        0 0 35px #00F5FF;
+}
+
+/* //for classic */
+body.classic #gamecanvas{
+    background: #87CEEB;
+    border: 3px solid #2E8B57;
+    box-shadow:
+        0 0 10px rgba(0,0,0,.25);
+}
+body.classic button{
+    background-color: #FFD166;
+    color: black;
+    border: none;
+}
+body.classic button:hover{
+    transform: scale(1.08);
+    background-color: #ffeb86;
+}
+body.classic #score{
+    color:  #030303;
+}
+body.classic h1{
+    color: #010507;
+}
+h1,#score,#gamecanvas,button{
+    transition: .4s;
+}
+button:disabled{
+    cursor:not-allowed;
+    opacity:.5;
+}
